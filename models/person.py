@@ -7,6 +7,7 @@ class Person:
     def name(self) -> str:
         return self._name
 
+
     @name.setter
     def name(self, value: str) -> None:
         if not value or not isinstance(value, str) or not value.strip():

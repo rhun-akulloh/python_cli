@@ -64,3 +64,4 @@ class Task:
     def __str__(self):
         assigned = f" → {self.assigned_to}" if self.assigned_to else ""
         return f"[{self.status.upper()}] {self.title}{assigned}"
+

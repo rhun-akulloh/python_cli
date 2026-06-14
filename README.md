@@ -74,3 +74,4 @@ python_cli/
 Data is stored as JSON in `data/`. Delete the folder to reset everything.
 
 **Limitations:** no `edit` command yet; no file locking for concurrent writes.
+

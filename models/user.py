@@ -40,3 +40,4 @@ class User(Person):
     def __str__(self):
         email_part = f" <{self.email}>" if self.email else ""
         return f"{self.name}{email_part} — {len(self.project_ids)} project(s)"
+
